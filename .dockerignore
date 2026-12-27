@@ -1,0 +1,6 @@
+data/
+.venv/
+.git/
+fraud_service/db.sqlite3
+**/__pycache__/
+*.py[cod]

@@ -1,0 +1,1 @@
+﻿n=500 concurrency=50 rps=31.8 p50=1522.3ms p95=1684.8ms p99=1740.8ms
